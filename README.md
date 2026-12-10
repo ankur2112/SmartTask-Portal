@@ -230,9 +230,9 @@ Free to modify and use.
 
 ## 👤 Developer
 
-Ankur
-abhay raj yadav 
-prem kumar 
+Ankur ,
+abhay raj yadav ,
+prem kumar ,
 SmartTask Portal – Mini Project
 B.Tech CSE
 ## 🚀 Live Demo
